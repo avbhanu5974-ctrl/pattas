@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Living ASCII</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<canvas id="c" width="720" height="1280"></canvas>
+<div id="panel">
+<label>Choose a photo<br><input type="file" id="file" accept="image/*"></label>
+<input id="t1" aria-label="Title" value="Up way too late...">
+<input id="t2" aria-label="Second line" value="making something just for you.">
+<label>Hide dark background<br><input type="range" id="cut" min="0" max="120" value="35"></label>
+<button id="play">Replay</button>
+<button id="rec">Record 10-second video</button>
+<div id="msg" role="status"></div>
+</div>
+<script src="script.js"></script>
+</body></html>
